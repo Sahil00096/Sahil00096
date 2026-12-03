@@ -1,4 +1,21 @@
-## Hi there 👋
+# Hi, I'm Sahil Kumar
+
+B.Tech CSE (Data Science) student at K.R. Mangalam University.
+
+## Skills
+
+| Area | Tools |
+|------|-------|
+| Operating Systems | Linux (Ubuntu on WSL) |
+| Scripting | Bash |
+| Version Control | Git, GitHub |
+| APIs | REST, curl, jq |
+| Documentation | Markdown |
+
+## Projects
+
+- [DeveloperPortfolio](https://github.com/Sahil00096/DeveloperPortfolio): my CS Fundamentals capstone
+- [Portfolio website](https://sahil00096.github.io/DeveloperPortfolio)
 
 <!--
 **Sahil00096/Sahil00096** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
