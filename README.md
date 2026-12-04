@@ -16,6 +16,9 @@ B.Tech CSE (Data Science) student at K.R. Mangalam University.
 
 - [DeveloperPortfolio](https://github.com/Sahil00096/DeveloperPortfolio): my CS Fundamentals capstone
 - [Portfolio website](https://sahil00096.github.io/DeveloperPortfolio)
+- ## Connect With Me
+- LinkedIn: [Sahil Kumar](https://www.linkedin.com/in/sahil-kumar-753480430/)
+- Email: sahilkr.patna222@gmail.com
 
 <!--
 **Sahil00096/Sahil00096** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
